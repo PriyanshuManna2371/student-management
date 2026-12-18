@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import StudentList from "./components/StudentList";
@@ -8,8 +8,8 @@ function App() {
   const [students, setStudents] = useState([
     {
       id: 1,
-      name: "Sujit Karmakar",
-      roll: "2422",
+      name: "Priyanshu Manna",
+      roll: "2371",
       department: "Computer Application",
       semester: "7th",
       cgpa: 8.7,
